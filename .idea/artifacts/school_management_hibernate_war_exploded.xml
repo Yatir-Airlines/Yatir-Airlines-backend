@@ -11,7 +11,7 @@
     <root id="root">
       <element id="directory" name="WEB-INF">
         <element id="directory" name="classes">
-          <element id="module-output" name="school_management_hibernate" />
+          <element id="module-output" name="yatir_Airlines_backend" />
         </element>
         <element id="directory" name="lib">
           <element id="library" level="project" name="Maven: javax.servlet:jstl:1.2" />
@@ -67,7 +67,7 @@
       <element id="directory" name="META-INF">
         <element id="file-copy" path="$PROJECT_DIR$/target/smis##0.1/META-INF/MANIFEST.MF" />
       </element>
-      <element id="javaee-facet-resources" facet="school_management_hibernate/web/Web" />
+      <element id="javaee-facet-resources" facet="yatir_Airlines_backend/web/Web" />
     </root>
   </artifact>
 </component>
